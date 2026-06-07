@@ -1,0 +1,6 @@
+{
+  "name": "Smart Food Inventory",
+  "description": "Enterprise-grade Food Inventory, Expiry Analytics, and Simulated Barcode Scanner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
